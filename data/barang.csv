@@ -1,0 +1,5 @@
+id,nama,satuan,stok,stok_minimum
+B01,Deterjen,liter,,5
+B02,Pewangi,liter,,5
+B03,Parfum,liter,,2
+B04,Plastik,pack,,3
